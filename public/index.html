@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Discord IR</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="sidebar">
+
+<h2>
+آنلاین
+</h2>
+
+<div id="users"></div>
+
+</div>
+
+<div class="chat">
+
+<div class="header">
+Discord IR
+</div>
+
+<div class="messages" id="messages"></div>
+
+<div class="input-area">
+
+<div class="input-box">
+
+<input
+type="text"
+id="messageInput"
+placeholder="پیام بنویس..."
+>
+
+<button id="sendBtn">
+ارسال
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
